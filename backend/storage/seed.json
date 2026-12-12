@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "fullName": "Blerina Hoxha",
+      "role": "Menaxhere",
+      "salt": "8af4eef4fd02356b",
+      "passwordHash": "74f274db5e200d1dce6698807fd15669fcb8723e31c4f4520ab21e2c683d5126"
+    },
+    {
+      "id": 2,
+      "username": "shitesi",
+      "fullName": "Endrit Morina",
+      "role": "Shites",
+      "salt": "6a1eb1c54b997adb",
+      "passwordHash": "6bb4711cfcf44f52796a740bb40444437ecf7f6dbce1fa3cf86b406f52750425"
+    }
+  ],
+  "vehicles": [],
+  "customers": [],
+  "interactions": [],
+  "sales": [],
+  "serviceOrders": []
+}
