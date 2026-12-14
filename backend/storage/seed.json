@@ -169,8 +169,100 @@
       "addedAt": "2026-11-15T21:43:22.436Z"
     }
   ],
-  "customers": [],
-  "interactions": [],
+  "customers": [
+    {
+      "id": 1,
+      "firstName": "Arta",
+      "lastName": "Shala",
+      "personalNumber": "1234567890",
+      "phone": "044 123 456",
+      "email": "arta.shala@gmail.com",
+      "city": "Prishtine",
+      "purchasesCount": 1,
+      "totalSpent": 22300,
+      "createdAt": "2026-07-13T21:43:22.436Z"
+    },
+    {
+      "id": 2,
+      "firstName": "Besnik",
+      "lastName": "Kelmendi",
+      "personalNumber": "1234567891",
+      "phone": "049 555 210",
+      "email": "besnik.k@hotmail.com",
+      "city": "Prizren",
+      "purchasesCount": 1,
+      "totalSpent": 16700,
+      "createdAt": "2026-09-01T21:43:22.436Z"
+    },
+    {
+      "id": 3,
+      "firstName": "Liridona",
+      "lastName": "Rexhepi",
+      "personalNumber": "1234567892",
+      "phone": "045 888 777",
+      "email": "",
+      "city": "Ferizaj",
+      "purchasesCount": 1,
+      "totalSpent": 35000,
+      "createdAt": "2026-11-10T21:43:22.436Z"
+    },
+    {
+      "id": 4,
+      "firstName": "Granit",
+      "lastName": "Bytyqi",
+      "personalNumber": "1234567893",
+      "phone": "044 321 654",
+      "email": "granit.b@gmail.com",
+      "city": "Gjakove",
+      "purchasesCount": 0,
+      "totalSpent": 0,
+      "createdAt": "2026-11-30T21:43:22.436Z"
+    },
+    {
+      "id": 5,
+      "firstName": "Mimoza",
+      "lastName": "Ahmeti",
+      "personalNumber": "1234567894",
+      "phone": "049 112 233",
+      "email": "mimoza.ahmeti@yahoo.com",
+      "city": "Peje",
+      "purchasesCount": 0,
+      "totalSpent": 0,
+      "createdAt": "2026-12-06T21:43:22.436Z"
+    }
+  ],
+  "interactions": [
+    {
+      "id": 1,
+      "customerId": 4,
+      "type": "visit",
+      "note": "Interesohet per nje vetur familjare deri ne 22 mije.",
+      "vehicleId": null,
+      "vehicleLabel": null,
+      "employee": "Endrit Morina",
+      "date": "2026-12-01T21:43:22.436Z"
+    },
+    {
+      "id": 2,
+      "customerId": 4,
+      "type": "test_drive",
+      "note": "I pelqeu, do te konsultohet me familjen.",
+      "vehicleId": 3,
+      "vehicleLabel": "Audi A3 Sportback (2020)",
+      "employee": "Endrit Morina",
+      "date": "2026-12-04T21:43:22.436Z"
+    },
+    {
+      "id": 3,
+      "customerId": 5,
+      "type": "call",
+      "note": "Pyeti per kushtet e kredise.",
+      "vehicleId": null,
+      "vehicleLabel": null,
+      "employee": "Blerina Hoxha",
+      "date": "2026-12-07T21:43:22.436Z"
+    }
+  ],
   "sales": [],
   "serviceOrders": []
 }
