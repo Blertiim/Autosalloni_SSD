@@ -329,5 +329,56 @@
       "date": "2026-12-05T21:43:22.436Z"
     }
   ],
-  "serviceOrders": []
+  "serviceOrders": [
+    {
+      "id": 1,
+      "orderNumber": "SRV-0001",
+      "vehicleId": 6,
+      "vehicleLabel": "Skoda Octavia (2021)",
+      "type": "repair",
+      "description": "Zevendesimi i pompes se ujit",
+      "mechanic": "Driton Berisha",
+      "laborCost": 80,
+      "partsCost": 145,
+      "customerId": 2,
+      "customerName": "Besnik Kelmendi",
+      "underWarranty": true,
+      "status": "completed",
+      "createdAt": "2026-10-31T21:43:22.436Z",
+      "closedAt": "2026-11-02T21:43:22.436Z"
+    },
+    {
+      "id": 2,
+      "orderNumber": "SRV-0002",
+      "vehicleId": 4,
+      "vehicleLabel": "Mercedes-Benz C 220d (2018)",
+      "type": "maintenance",
+      "description": "Servis i rregullt, nderrimi i vajit dhe filtrave",
+      "mechanic": "Valon Gashi",
+      "laborCost": 45,
+      "partsCost": 110,
+      "customerId": 1,
+      "customerName": "Arta Shala",
+      "underWarranty": false,
+      "status": "completed",
+      "createdAt": "2026-11-20T21:43:22.436Z",
+      "closedAt": "2026-11-20T21:43:22.436Z"
+    },
+    {
+      "id": 3,
+      "orderNumber": "SRV-0003",
+      "vehicleId": 8,
+      "vehicleLabel": "Fiat 500 (2017)",
+      "type": "preparation",
+      "description": "Nderrimi i vajit, filtrave dhe pastrim i brendshem",
+      "mechanic": "Arben Krasniqi",
+      "laborCost": 60,
+      "partsCost": 90,
+      "customerId": null,
+      "customerName": null,
+      "underWarranty": false,
+      "status": "in_progress",
+      "createdAt": "2026-12-08T21:43:22.436Z"
+    }
+  ]
 }
