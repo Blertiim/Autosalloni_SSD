@@ -4,6 +4,8 @@ import Layout from './components/Layout';
 import LoginPage from './pages/LoginPage';
 import DashboardPage from './pages/DashboardPage';
 import InventoryPage from './modules/inventory/InventoryPage';
+import CustomersPage from './modules/customers/CustomersPage';
+import CustomerDetails from './modules/customers/CustomerDetails';
 
 function App() {
   const { user } = useAuth();
@@ -21,6 +23,8 @@ function App() {
       <Route element={<Layout />}>
         <Route path="/" element={<DashboardPage />} />
         <Route path="/inventari" element={<InventoryPage />} />
+        <Route path="/klientet" element={<CustomersPage />} />
+        <Route path="/klientet/:id" element={<CustomerDetails />} />
         <Route path="*" element={<Navigate to="/" />} />
       </Route>
     </Routes>
