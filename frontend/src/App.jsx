@@ -2,6 +2,8 @@ import { Navigate, Route, Routes } from 'react-router-dom';
 import { useAuth } from './context/AuthContext';
 import Layout from './components/Layout';
 import LoginPage from './pages/LoginPage';
+import DashboardPage from './pages/DashboardPage';
+import InventoryPage from './modules/inventory/InventoryPage';
 
 function App() {
   const { user } = useAuth();
@@ -17,7 +19,8 @@ function App() {
   return (
     <Routes>
       <Route element={<Layout />}>
-        <Route path="/" element={<p className="muted">Zgjidhni nje modul nga menuja.</p>} />
+        <Route path="/" element={<DashboardPage />} />
+        <Route path="/inventari" element={<InventoryPage />} />
         <Route path="*" element={<Navigate to="/" />} />
       </Route>
     </Routes>
