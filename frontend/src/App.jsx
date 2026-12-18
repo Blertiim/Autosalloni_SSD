@@ -8,6 +8,7 @@ import CustomersPage from './modules/customers/CustomersPage';
 import CustomerDetails from './modules/customers/CustomerDetails';
 import SalesPage from './modules/sales/SalesPage';
 import NewSalePage from './modules/sales/NewSalePage';
+import ServicePage from './modules/service/ServicePage';
 
 function App() {
   const { user } = useAuth();
@@ -29,6 +30,7 @@ function App() {
         <Route path="/klientet/:id" element={<CustomerDetails />} />
         <Route path="/shitjet" element={<SalesPage />} />
         <Route path="/shitjet/e-re" element={<NewSalePage />} />
+        <Route path="/servisi" element={<ServicePage />} />
         <Route path="*" element={<Navigate to="/" />} />
       </Route>
     </Routes>

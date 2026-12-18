@@ -4,20 +4,23 @@ import StatCard from '../components/StatCard';
 import StatusBadge from '../components/StatusBadge';
 import { getInventoryStats } from '../modules/inventory/inventoryApi';
 import { getSales, getSalesStats } from '../modules/sales/salesApi';
+import { getServiceStats } from '../modules/service/serviceApi';
 import { formatDate, formatPrice } from '../utils/format';
 
 function DashboardPage() {
   const [inventory, setInventory] = useState(null);
   const [sales, setSales] = useState(null);
+  const [service, setService] = useState(null);
   const [latestSales, setLatestSales] = useState([]);
 
   useEffect(() => {
     getInventoryStats().then(setInventory);
     getSalesStats().then(setSales);
+    getServiceStats().then(setService);
     getSales().then((list) => setLatestSales(list.slice(0, 5)));
   }, []);
 
-  if (!inventory || !sales) {
+  if (!inventory || !sales || !service) {
     return <p className="muted">Duke u ngarkuar...</p>;
   }
 
@@ -37,6 +40,7 @@ function DashboardPage() {
         <StatCard label="Automjete ne dispozicion" value={inventory.available} hint={`${inventory.total} gjithsej`} />
         <StatCard label="Vlera e stokut" value={formatPrice(inventory.stockValue)} />
         <StatCard label="Shitjet kete muaj" value={sales.salesThisMonth} hint={formatPrice(sales.revenueThisMonth)} />
+        <StatCard label="Porosi ne servis" value={service.open + service.inProgress} hint={`${service.inProgress} ne punim`} />
       </div>
 
       <div className="card">
