@@ -21,7 +21,7 @@ Modelet e projektimit qe perdoren:
 - **Strategy** - `backend/src/business/sales/payment/`
 - **Observer** - `backend/src/shared/EventBus.js`
 
-Me shume detaje jane ne folderin [docs](docs/).
+
 
 ## Modulet dhe pergjegjesite
 
@@ -39,36 +39,6 @@ Si lidhen modulet:
 - **Klientet** perdor Inventarin per test drive dhe degjon ngjarjet e shitjeve per te perditesuar blerjet.
 - **Servisi** perdor Inventarin, Shitjet (a eshte automjeti ne garanci) dhe Klientet.
 
-## Si te ndizet projekti
-
-Duhet Node.js 18 ose me i ri.
-
-Backend:
-
-```bash
-cd backend
-npm install
-npm start
-```
-
-Serveri ndizet ne `http://localhost:5000`. Ne ndezjen e pare krijohet `storage/db.json` nga `storage/seed.json`. Per t'i kthyer te dhenat ne gjendjen fillestare: `npm run reset-db`.
-
-Frontend (ne terminal tjeter):
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-Aplikacioni hapet ne `http://localhost:3000`.
-
-Perdoruesit per testim:
-
-| Perdoruesi | Fjalekalimi |
-|---|---|
-| admin | admin123 |
-| shitesi | shitesi123 |
 
 ## API
 
